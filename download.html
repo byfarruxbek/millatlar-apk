@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nations — Millatlar Festivali (Android APK)</title>
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <style>
+    :root {
+      --bg: #040b12;
+      --panel: #08131f;
+      --border: rgba(46, 242, 227, 0.22);
+      --mint: #2bf0c0;
+      --cyan: #2ef2e3;
+      --orange: #ff4d17;
+      --sand: #ffb542;
+      --text: #f2f7fc;
+      --muted: #8ea5b5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(circle at 18% 15%, rgba(255, 77, 23, 0.14), transparent 42%),
+        radial-gradient(circle at 82% 20%, rgba(46, 242, 227, 0.13), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+    .card {
+      width: 100%;
+      max-width: 560px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--cyan);
+      padding: 32px 28px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+    }
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 18px;
+      font-weight: 600;
+    }
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 22px;
+    }
+    .app-icon {
+      width: 76px;
+      height: 76px;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      flex-shrink: 0;
+      background: #040b12;
+      object-fit: cover;
+    }
+    h1 {
+      font-size: 32px;
+      letter-spacing: 0.06em;
+      line-height: 1.1;
+      font-weight: 800;
+    }
+    .subtitle {
+      color: var(--sand);
+      font-size: 15px;
+      margin-top: 6px;
+      font-weight: 500;
+    }
+    .desc {
+      color: var(--muted);
+      font-size: 14.5px;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+    .specs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 26px;
+    }
+    .spec {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      padding: 12px 10px;
+      text-align: center;
+    }
+    .spec-val {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .spec-lbl {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .btn-primary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 17px 20px;
+      background: var(--mint);
+      color: #031118;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      transition: transform 0.12s ease, filter 0.12s ease;
+    }
+    .btn-primary:hover {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+    }
+    .btn-secondary {
+      display: block;
+      width: 100%;
+      margin-top: 12px;
+      padding: 13px 16px;
+      background: transparent;
+      border: 1px solid rgba(255, 181, 66, 0.45);
+      color: var(--sand);
+      text-align: center;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 13.5px;
+      letter-spacing: 0.05em;
+    }
+    .features {
+      margin-top: 26px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .features h2 {
+      font-size: 12.5px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 12px;
+    }
+    .features ul {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .features li::before {
+      content: "▸ ";
+      color: var(--mint);
+    }
+    @media (max-width: 440px) {
+      .card { padding: 24px 18px; }
+      h1 { font-size: 26px; }
+      .specs { grid-template-columns: 1fr 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="eyebrow">M I L L A T L A R &nbsp;/&nbsp; 0 1</div>
+    <div class="hero">
+      <img class="app-icon" src="./icon.png" alt="Nations Icon" />
+      <div>
+        <h1>NATIONS</h1>
+        <div class="subtitle">Toshkent &nbsp;/&nbsp; Osaka &nbsp;/&nbsp; Rio — Android nashri</div>
+      </div>
+    </div>
+
+    <p class="desc">
+      Unreal Engine 5.8 asosidagi to‘liq 3D o‘yin: Millatlar festivali, Ruby Sprint ko‘prik poygasi, shahar bizneslari, avia-parvoz, sensorli boshqaruv va ochiladigan bino/mashina eshiklari bilan.
+    </p>
+
+    <div class="specs">
+      <div class="spec">
+        <div class="spec-val">194 MB</div>
+        <div class="spec-lbl">APK Hajmi</div>
+      </div>
+      <div class="spec">
+        <div class="spec-val">v0.7.0</div>
+        <div class="spec-lbl">Talqin</div>
+      </div>
+      <div class="spec">
+        <div class="spec-val">ARM64</div>
+        <div class="spec-lbl">Android 8.0+</div>
+      </div>
+    </div>
+
+    <a class="btn-primary" href="https://github.com/byfarruxbek/millatlar-apk/releases/download/v0.7.0/Nations-arm64.apk">
+      <span>APK YUKLAB OLISH (Nations-arm64.apk)</span>
+    </a>
+
+    <a class="btn-secondary" href="https://github.com/byfarruxbek/millatlar-apk/releases/tag/v0.7.0">
+      GitHub Release sahifasini ochish (v0.7.0)
+    </a>
+
+    <section class="features">
+      <h2>Android versiya imkoniyatlari</h2>
+      <ul>
+        <li>To‘liq multi-touch boshqaruv: 360° analog joystick, erkin kamera va pedallar</li>
+        <li>Binolar va mashinalar yonida alohida «ESHIKNI OCHISH» tugmasi va jonli foyelar</li>
+        <li>Toshkent, Osaka va Rio festival mini-o‘yinlari hamda Ruby Sprint poygasi</li>
+        <li>Barcha ma’lumotlar bitta APK ichida jamlangan (qo‘shimcha OBB talab etilmaydi)</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
